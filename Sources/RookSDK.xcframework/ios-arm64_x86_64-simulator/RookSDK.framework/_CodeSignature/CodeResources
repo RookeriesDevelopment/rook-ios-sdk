@@ -18,43 +18,43 @@
 		</data>
 		<key>Modules/RookSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		ZM0VA0Hq4vglXP2teTjbvNIzUzw=
+		8IeOzjZY1bmbawaxjj0JGwTbM88=
 		</data>
 		<key>Modules/RookSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		pZnGP34+D7RPf/iYH1Z3PrjpJaY=
+		ZzzccjK8vo4se2JHnq8RcUDxncA=
 		</data>
 		<key>Modules/RookSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		dpVthdRlCl4liUo838ijPitJHDM=
+		fZ5ZwJYZUJegHnGGjZ3rxv3IIGo=
 		</data>
 		<key>Modules/RookSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		pZnGP34+D7RPf/iYH1Z3PrjpJaY=
+		VuAAgKH25daWO1PeTj8c9mC4iFI=
 		</data>
 		<key>Modules/RookSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		5xNiIyTDI5LEvHnRmzQHKtQ/dfg=
+		AwwM/ZY/bT/ZkSrF9MyQIuECOko=
 		</data>
 		<key>Modules/RookSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		ZM0VA0Hq4vglXP2teTjbvNIzUzw=
+		8IeOzjZY1bmbawaxjj0JGwTbM88=
 		</data>
 		<key>Modules/RookSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		SKnW34+D/4+NuguSaa5zd6z9wU0=
+		vhPL/cfdGabUxtmZzOMTuKtIR/Q=
 		</data>
 		<key>Modules/RookSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		IcX7jTdnsnAexSb8SA8VLDnsRrU=
+		czGGW0cLIsQSeJJYoxe5hxbyiKE=
 		</data>
 		<key>Modules/RookSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		SKnW34+D/4+NuguSaa5zd6z9wU0=
+		HDhJn9p7Dnhx52wbGFW2NtCFTVM=
 		</data>
 		<key>Modules/RookSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		KrOuv0V4K0cw+3879YoqOgj0Ss4=
+		HtY//ZRXZkWyB7ovxL+1W44jddI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -113,70 +113,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			F3NBO4B36plyQNY9Ihja3jCtpkMy9Uwdehh7HT6Bi/E=
+			OSx9HykD+bgXACdSpTUT+oZQp5tM6fWLIH+7LFE4cCc=
 			</data>
 		</dict>
 		<key>Modules/RookSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KxI14DmhxYv1S0q0pKGippIF3sCVY94S/bryyfLbobY=
+			eJTJhKW+duL83clGcfZiNn5GnecSsz84Bf1KMEjHV7s=
 			</data>
 		</dict>
 		<key>Modules/RookSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/Sl6KSdIBslk8iTe4PSYnoduUicVnwtFncR4Nf7Su14=
+			DRxMajFbyR4J4SWpRBOtgH7DnI0NjKk8AkxUgSs8y7I=
 			</data>
 		</dict>
 		<key>Modules/RookSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KxI14DmhxYv1S0q0pKGippIF3sCVY94S/bryyfLbobY=
+			3b38HS90SpbluNYQwivr88vOS1OQtyvb5tqmJLVHnkY=
 			</data>
 		</dict>
 		<key>Modules/RookSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+UsR8fnJmQK5ilIsKHIuuvN9Bp+D5qVwncsJVWEmJi4=
+			2Yp69FraKzDIdwSyiBYtpimCGlf1EjKn6zNybBzicPE=
 			</data>
 		</dict>
 		<key>Modules/RookSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			F3NBO4B36plyQNY9Ihja3jCtpkMy9Uwdehh7HT6Bi/E=
+			OSx9HykD+bgXACdSpTUT+oZQp5tM6fWLIH+7LFE4cCc=
 			</data>
 		</dict>
 		<key>Modules/RookSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vreI59Sdjw+AwpPUhKs9BcFN8nNFA2CEHNOmJrWdrJA=
+			RNP+stYXezduFRb71YfFrIaFNq5glUIUrDex12OwE9M=
 			</data>
 		</dict>
 		<key>Modules/RookSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HmdsKifbUnoiifWk9LtSXsO3v+kSiBkMtn+fga1CgVE=
+			1jR2GvmJT5VxGT5ATiqkkdGITVEYWN968EMNngy/kTU=
 			</data>
 		</dict>
 		<key>Modules/RookSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vreI59Sdjw+AwpPUhKs9BcFN8nNFA2CEHNOmJrWdrJA=
+			MXGySdCCHMKMXGXn3oNjKUZND8l2EyZW6Ua8dE5l984=
 			</data>
 		</dict>
 		<key>Modules/RookSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kD5B9fZgP3kfl4ptFzd9e7DQI13xT068FtL7hzP3vac=
+			T9mO2NUMx4DefgSltbd2znKMuO1Kauyl2F5OSJcTm4E=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

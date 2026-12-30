@@ -8,6 +8,7 @@ import CryptoKit
 import Foundation
 import HealthKit
 @_exported import RookSDK
+import Security
 import Swift
 import SwiftUI
 import UIKit
@@ -283,6 +284,9 @@ public struct RookStressGranular : Swift.Encodable {
   final public func getSDKVersion() -> Swift.String
   final public func setEnvironment(_ environment: RookSDK.RookEnvironment)
   final public func getEnvironment() -> RookSDK.RookEnvironment
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func getAuthMode() -> RookSDK.AuthMode?
+  #endif
   #if compiler(>=5.3) && $NonescapableTypes
   final public func initRook(completion: @escaping (Swift.Result<Swift.Bool, any Swift.Error>) -> Swift.Void)
   #endif
@@ -1094,6 +1098,17 @@ public struct RookTssGranular : Swift.Encodable {
   public let intervalDurationSeconds: Swift.Int, tss1_500_Score: Swift.Int
   public func encode(to encoder: any Swift.Encoder) throws
 }
+public enum AuthMode : Swift.String {
+  case legacy
+  case code
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
 public enum HTTPMethod : Swift.String {
   case get
   case post
@@ -1284,6 +1299,10 @@ public enum RookError : Swift.Error, Swift.Equatable {
   case invalidEventType
   case appDeInitialized
   case timeZoneNotAvailable
+  case authModeMismatch
+  case userAlreadyRegistered
+  case logoutRequired
+  case deviceKeyError
   case unknown
   public static func == (a: RookSDK.RookError, b: RookSDK.RookError) -> Swift.Bool
 }
@@ -1331,6 +1350,21 @@ public enum PendingDatesToUploadTypes : Swift.String {
   public var rawValue: Swift.String {
     get
   }
+}
+public enum SessionState : Swift.String {
+  case loggedIn
+  case loggedOut
+  case sessionLost
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public protocol RookSessionStateDelegate : AnyObject {
+  func sessionStateDidChange(previousState: RookSDK.SessionState, currentState: RookSDK.SessionState)
 }
 public enum HealthDataType : Swift.String, Swift.CaseIterable, Swift.Identifiable {
   public var id: RookSDK.HealthDataType {
@@ -1485,6 +1519,9 @@ extension RookSDK.PermissionStatus : Swift.RawRepresentable {}
 extension RookSDK.RookTransmissionEventType : Swift.Equatable {}
 extension RookSDK.RookTransmissionEventType : Swift.Hashable {}
 extension RookSDK.RookTransmissionEventType : Swift.RawRepresentable {}
+extension RookSDK.AuthMode : Swift.Equatable {}
+extension RookSDK.AuthMode : Swift.Hashable {}
+extension RookSDK.AuthMode : Swift.RawRepresentable {}
 extension RookSDK.HTTPMethod : Swift.Equatable {}
 extension RookSDK.HTTPMethod : Swift.Hashable {}
 extension RookSDK.HTTPMethod : Swift.RawRepresentable {}
@@ -1505,6 +1542,9 @@ extension RookSDK.RookEnvironment : Swift.Hashable {}
 extension RookSDK.PendingDatesToUploadTypes : Swift.Equatable {}
 extension RookSDK.PendingDatesToUploadTypes : Swift.Hashable {}
 extension RookSDK.PendingDatesToUploadTypes : Swift.RawRepresentable {}
+extension RookSDK.SessionState : Swift.Equatable {}
+extension RookSDK.SessionState : Swift.Hashable {}
+extension RookSDK.SessionState : Swift.RawRepresentable {}
 extension RookSDK.HealthDataType : Swift.Equatable {}
 extension RookSDK.HealthDataType : Swift.Hashable {}
 extension RookSDK.HealthDataType : Swift.RawRepresentable {}

@@ -4668,6 +4668,16 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "HealthKit",
         "printedName": "HealthKit",
         "declKind": "Import",
@@ -10362,6 +10372,276 @@
           },
           {
             "kind": "Function",
+            "name": "getAuthMode",
+            "printedName": "getAuthMode()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "RookSDK.AuthMode?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AuthMode",
+                    "printedName": "RookSDK.AuthMode",
+                    "usr": "s:7RookSDK8AuthModeO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7RookSDK0A27ConnectConfigurationManagerC11getAuthModeAA0gH0OSgyF",
+            "mangledName": "$s7RookSDK0A27ConnectConfigurationManagerC11getAuthModeAA0gH0OSgyF",
+            "moduleName": "RookSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "login",
+            "printedName": "login(clientUUID:environment:userID:code:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RookEnvironment",
+                "printedName": "RookSDK.RookEnvironment",
+                "usr": "s:7RookSDK0A11EnvironmentO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Result<Swift.Bool, any Swift.Error>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Result",
+                    "printedName": "Swift.Result<Swift.Bool, any Swift.Error>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Error",
+                        "printedName": "any Swift.Error",
+                        "usr": "s:s5ErrorP"
+                      }
+                    ],
+                    "usr": "s:s6ResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7RookSDK0A27ConnectConfigurationManagerC5login10clientUUID11environment6userID4code10completionySS_AA0A11EnvironmentOS2Sys6ResultOySbs5Error_pGctF",
+            "mangledName": "$s7RookSDK0A27ConnectConfigurationManagerC5login10clientUUID11environment6userID4code10completionySS_AA0A11EnvironmentOS2Sys6ResultOySbs5Error_pGctF",
+            "moduleName": "RookSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Experimental"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "sessionStateDelegate",
+            "printedName": "sessionStateDelegate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any RookSDK.RookSessionStateDelegate)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RookSessionStateDelegate",
+                    "printedName": "any RookSDK.RookSessionStateDelegate",
+                    "usr": "s:7RookSDK0A20SessionStateDelegateP"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7RookSDK0A27ConnectConfigurationManagerC20sessionStateDelegateAA0a7SessiongH0_pSgvp",
+            "mangledName": "$s7RookSDK0A27ConnectConfigurationManagerC20sessionStateDelegateAA0a7SessiongH0_pSgvp",
+            "moduleName": "RookSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Experimental"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any RookSDK.RookSessionStateDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RookSessionStateDelegate",
+                        "printedName": "any RookSDK.RookSessionStateDelegate",
+                        "usr": "s:7RookSDK0A20SessionStateDelegateP"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7RookSDK0A27ConnectConfigurationManagerC20sessionStateDelegateAA0a7SessiongH0_pSgvg",
+                "mangledName": "$s7RookSDK0A27ConnectConfigurationManagerC20sessionStateDelegateAA0a7SessiongH0_pSgvg",
+                "moduleName": "RookSDK",
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "Experimental"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any RookSDK.RookSessionStateDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RookSessionStateDelegate",
+                        "printedName": "any RookSDK.RookSessionStateDelegate",
+                        "usr": "s:7RookSDK0A20SessionStateDelegateP"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7RookSDK0A27ConnectConfigurationManagerC20sessionStateDelegateAA0a7SessiongH0_pSgvs",
+                "mangledName": "$s7RookSDK0A27ConnectConfigurationManagerC20sessionStateDelegateAA0a7SessiongH0_pSgvs",
+                "moduleName": "RookSDK",
+                "declAttributes": [
+                  "Final"
+                ],
+                "spi_group_names": [
+                  "Experimental"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7RookSDK0A27ConnectConfigurationManagerC20sessionStateDelegateAA0a7SessiongH0_pSgvM",
+                "mangledName": "$s7RookSDK0A27ConnectConfigurationManagerC20sessionStateDelegateAA0a7SessiongH0_pSgvM",
+                "moduleName": "RookSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "SPIAccessControl"
+                ],
+                "spi_group_names": [
+                  "Experimental"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "getSessionState",
+            "printedName": "getSessionState()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SessionState",
+                "printedName": "RookSDK.SessionState",
+                "usr": "s:7RookSDK12SessionStateO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7RookSDK0A27ConnectConfigurationManagerC15getSessionStateAA0gH0OyF",
+            "mangledName": "$s7RookSDK0A27ConnectConfigurationManagerC15getSessionStateAA0gH0OyF",
+            "moduleName": "RookSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "Experimental"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "initRook",
             "printedName": "initRook(completion:)",
             "children": [
@@ -11095,6 +11375,30 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "CryptoKit",
+        "printedName": "CryptoKit",
+        "declKind": "Import",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "RookSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Security",
+        "printedName": "Security",
+        "declKind": "Import",
+        "moduleName": "RookSDK"
       },
       {
         "kind": "Import",
@@ -18425,6 +18729,16 @@
         "printedName": "HealthKit",
         "declKind": "Import",
         "moduleName": "RookSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -28592,6 +28906,16 @@
         "printedName": "HealthKit",
         "declKind": "Import",
         "moduleName": "RookSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -45863,6 +46187,230 @@
         ]
       },
       {
+        "kind": "TypeDecl",
+        "name": "AuthMode",
+        "printedName": "AuthMode",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "legacy",
+            "printedName": "legacy",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(RookSDK.AuthMode.Type) -> RookSDK.AuthMode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AuthMode",
+                    "printedName": "RookSDK.AuthMode",
+                    "usr": "s:7RookSDK8AuthModeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "RookSDK.AuthMode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AuthMode",
+                        "printedName": "RookSDK.AuthMode",
+                        "usr": "s:7RookSDK8AuthModeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7RookSDK8AuthModeO6legacyyA2CmF",
+            "mangledName": "$s7RookSDK8AuthModeO6legacyyA2CmF",
+            "moduleName": "RookSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "code",
+            "printedName": "code",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(RookSDK.AuthMode.Type) -> RookSDK.AuthMode",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AuthMode",
+                    "printedName": "RookSDK.AuthMode",
+                    "usr": "s:7RookSDK8AuthModeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "RookSDK.AuthMode.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AuthMode",
+                        "printedName": "RookSDK.AuthMode",
+                        "usr": "s:7RookSDK8AuthModeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7RookSDK8AuthModeO4codeyA2CmF",
+            "mangledName": "$s7RookSDK8AuthModeO4codeyA2CmF",
+            "moduleName": "RookSDK"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "RookSDK.AuthMode?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AuthMode",
+                    "printedName": "RookSDK.AuthMode",
+                    "usr": "s:7RookSDK8AuthModeO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7RookSDK8AuthModeO8rawValueACSgSS_tcfc",
+            "mangledName": "$s7RookSDK8AuthModeO8rawValueACSgSS_tcfc",
+            "moduleName": "RookSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7RookSDK8AuthModeO8rawValueSSvp",
+            "mangledName": "$s7RookSDK8AuthModeO8rawValueSSvp",
+            "moduleName": "RookSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7RookSDK8AuthModeO8rawValueSSvg",
+                "mangledName": "$s7RookSDK8AuthModeO8rawValueSSvg",
+                "moduleName": "RookSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:7RookSDK8AuthModeO",
+        "mangledName": "$s7RookSDK8AuthModeO",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
@@ -46045,6 +46593,16 @@
         "printedName": "CoreLocation",
         "declKind": "Import",
         "moduleName": "RookSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -50861,6 +51419,16 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "HealthKit",
         "printedName": "HealthKit",
         "declKind": "Import",
@@ -52671,6 +53239,154 @@
           },
           {
             "kind": "Var",
+            "name": "authModeMismatch",
+            "printedName": "authModeMismatch",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(RookSDK.RookError.Type) -> RookSDK.RookError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RookError",
+                    "printedName": "RookSDK.RookError",
+                    "usr": "s:7RookSDK0A5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "RookSDK.RookError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RookError",
+                        "printedName": "RookSDK.RookError",
+                        "usr": "s:7RookSDK0A5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7RookSDK0A5ErrorO16authModeMismatchyA2CmF",
+            "mangledName": "$s7RookSDK0A5ErrorO16authModeMismatchyA2CmF",
+            "moduleName": "RookSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "userAlreadyRegistered",
+            "printedName": "userAlreadyRegistered",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(RookSDK.RookError.Type) -> RookSDK.RookError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RookError",
+                    "printedName": "RookSDK.RookError",
+                    "usr": "s:7RookSDK0A5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "RookSDK.RookError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RookError",
+                        "printedName": "RookSDK.RookError",
+                        "usr": "s:7RookSDK0A5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7RookSDK0A5ErrorO21userAlreadyRegisteredyA2CmF",
+            "mangledName": "$s7RookSDK0A5ErrorO21userAlreadyRegisteredyA2CmF",
+            "moduleName": "RookSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "logoutRequired",
+            "printedName": "logoutRequired",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(RookSDK.RookError.Type) -> RookSDK.RookError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RookError",
+                    "printedName": "RookSDK.RookError",
+                    "usr": "s:7RookSDK0A5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "RookSDK.RookError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RookError",
+                        "printedName": "RookSDK.RookError",
+                        "usr": "s:7RookSDK0A5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7RookSDK0A5ErrorO14logoutRequiredyA2CmF",
+            "mangledName": "$s7RookSDK0A5ErrorO14logoutRequiredyA2CmF",
+            "moduleName": "RookSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "deviceKeyError",
+            "printedName": "deviceKeyError",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(RookSDK.RookError.Type) -> RookSDK.RookError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RookError",
+                    "printedName": "RookSDK.RookError",
+                    "usr": "s:7RookSDK0A5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "RookSDK.RookError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RookError",
+                        "printedName": "RookSDK.RookError",
+                        "usr": "s:7RookSDK0A5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7RookSDK0A5ErrorO09deviceKeyC0yA2CmF",
+            "mangledName": "$s7RookSDK0A5ErrorO09deviceKeyC0yA2CmF",
+            "moduleName": "RookSDK"
+          },
+          {
+            "kind": "Var",
             "name": "unknown",
             "printedName": "unknown",
             "children": [
@@ -53609,6 +54325,16 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "HealthKit",
         "printedName": "HealthKit",
         "declKind": "Import",
@@ -54265,6 +54991,346 @@
         "moduleName": "RookSDK",
         "declAttributes": [
           "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SessionState",
+        "printedName": "SessionState",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "loggedIn",
+            "printedName": "loggedIn",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(RookSDK.SessionState.Type) -> RookSDK.SessionState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SessionState",
+                    "printedName": "RookSDK.SessionState",
+                    "usr": "s:7RookSDK12SessionStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "RookSDK.SessionState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SessionState",
+                        "printedName": "RookSDK.SessionState",
+                        "usr": "s:7RookSDK12SessionStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7RookSDK12SessionStateO8loggedInyA2CmF",
+            "mangledName": "$s7RookSDK12SessionStateO8loggedInyA2CmF",
+            "moduleName": "RookSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "loggedOut",
+            "printedName": "loggedOut",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(RookSDK.SessionState.Type) -> RookSDK.SessionState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SessionState",
+                    "printedName": "RookSDK.SessionState",
+                    "usr": "s:7RookSDK12SessionStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "RookSDK.SessionState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SessionState",
+                        "printedName": "RookSDK.SessionState",
+                        "usr": "s:7RookSDK12SessionStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7RookSDK12SessionStateO9loggedOutyA2CmF",
+            "mangledName": "$s7RookSDK12SessionStateO9loggedOutyA2CmF",
+            "moduleName": "RookSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "sessionLost",
+            "printedName": "sessionLost",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(RookSDK.SessionState.Type) -> RookSDK.SessionState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SessionState",
+                    "printedName": "RookSDK.SessionState",
+                    "usr": "s:7RookSDK12SessionStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "RookSDK.SessionState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SessionState",
+                        "printedName": "RookSDK.SessionState",
+                        "usr": "s:7RookSDK12SessionStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7RookSDK12SessionStateO11sessionLostyA2CmF",
+            "mangledName": "$s7RookSDK12SessionStateO11sessionLostyA2CmF",
+            "moduleName": "RookSDK"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "RookSDK.SessionState?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SessionState",
+                    "printedName": "RookSDK.SessionState",
+                    "usr": "s:7RookSDK12SessionStateO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7RookSDK12SessionStateO8rawValueACSgSS_tcfc",
+            "mangledName": "$s7RookSDK12SessionStateO8rawValueACSgSS_tcfc",
+            "moduleName": "RookSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7RookSDK12SessionStateO8rawValueSSvp",
+            "mangledName": "$s7RookSDK12SessionStateO8rawValueSSvp",
+            "moduleName": "RookSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7RookSDK12SessionStateO8rawValueSSvg",
+                "mangledName": "$s7RookSDK12SessionStateO8rawValueSSvg",
+                "moduleName": "RookSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:7RookSDK12SessionStateO",
+        "mangledName": "$s7RookSDK12SessionStateO",
+        "moduleName": "RookSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "RookSessionStateDelegate",
+        "printedName": "RookSessionStateDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "sessionStateDidChange",
+            "printedName": "sessionStateDidChange(previousState:currentState:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SessionState",
+                "printedName": "RookSDK.SessionState",
+                "usr": "s:7RookSDK12SessionStateO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SessionState",
+                "printedName": "RookSDK.SessionState",
+                "usr": "s:7RookSDK12SessionStateO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7RookSDK0A20SessionStateDelegateP07sessionD9DidChange08previousD007currentD0yAA0cD0O_AHtF",
+            "mangledName": "$s7RookSDK0A20SessionStateDelegateP07sessionD9DidChange08previousD007currentD0yAA0cD0O_AHtF",
+            "moduleName": "RookSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : RookSDK.RookSessionStateDelegate>",
+            "sugared_genericSig": "<Self where Self : RookSDK.RookSessionStateDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:7RookSDK0A20SessionStateDelegateP",
+        "mangledName": "$s7RookSDK0A20SessionStateDelegateP",
+        "moduleName": "RookSDK",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
         ]
       },
       {
@@ -59880,6 +60946,48 @@
       "value": "\"We could not decode the response.\""
     },
     {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Netwroking\/Manager\/NetworkManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11044,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Netwroking\/Manager\/NetworkManager.swift",
+      "kind": "FloatLiteral",
+      "offset": 11077,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Netwroking\/Manager\/NetworkManager.swift",
+      "kind": "FloatLiteral",
+      "offset": 11110,
+      "length": 4,
+      "value": "16.0"
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Netwroking\/Manager\/NetworkManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12985,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Netwroking\/Manager\/NetworkManager.swift",
+      "kind": "FloatLiteral",
+      "offset": 13018,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Netwroking\/Manager\/NetworkManager.swift",
+      "kind": "FloatLiteral",
+      "offset": 13051,
+      "length": 4,
+      "value": "16.0"
+    },
+    {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Transmission\/Data\/TrasnmissionNetworking\/Entities\/CommonGranular\/RookTempGranularTransmissionNetworking.swift",
       "kind": "StringLiteral",
       "offset": 635,
@@ -60029,14 +61137,14 @@
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Configuration\/RookConnectConfigurationManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1658,
+      "offset": 1986,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Configuration\/RookConnectConfigurationManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1707,
+      "offset": 2035,
       "length": 5,
       "value": "false"
     },
@@ -60466,6 +61574,48 @@
       "offset": 6556,
       "length": 21,
       "value": "\"non_structured_data\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/DeviceKeyManager.swift",
+      "kind": "StringLiteral",
+      "offset": 3158,
+      "length": 28,
+      "value": "\"com.rook.RookSDK.deviceKey\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/DeviceKeyManager.swift",
+      "kind": "StringLiteral",
+      "offset": 3362,
+      "length": 7,
+      "value": "\"ES256\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/DeviceKeyManager.swift",
+      "kind": "StringLiteral",
+      "offset": 3402,
+      "length": 17,
+      "value": "\"rook-device+jwt\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/DeviceKeyManager.swift",
+      "kind": "StringLiteral",
+      "offset": 3557,
+      "length": 15,
+      "value": "\"\/v2\/code\/auth\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/DeviceKeyManager.swift",
+      "kind": "StringLiteral",
+      "offset": 3612,
+      "length": 22,
+      "value": "\"\/v2\/code\/auth\/repair\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/DeviceKeyManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3681,
+      "length": 3,
+      "value": "300"
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Sleep\/Extraction\/Domain\/Factory\/SleepDataDurationFactory.swift",
@@ -61863,23 +63013,58 @@
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Domain\/FetchBearerTokenUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 482,
+      "offset": 611,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Domain\/FetchBearerTokenUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 520,
+      "offset": 649,
       "length": 3,
       "value": "403"
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Domain\/FetchBearerTokenUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 562,
+      "offset": 691,
       "length": 3,
       "value": "401"
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Domain\/FetchBearerTokenUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1026,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Domain\/FetchBearerTokenUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1227,
+      "length": 2,
+      "value": "90"
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Domain\/FetchBearerTokenUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1232,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Domain\/FetchBearerTokenUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1237,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Domain\/FetchBearerTokenUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1242,
+      "length": 2,
+      "value": "60"
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Transmission\/Data\/TrasnmissionNetworking\/PhysicalNetworking\/Entities\/Granular\/RookTraveledDistanceGranularNetworking.swift",
@@ -65168,41 +66353,69 @@
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/ConfigFiles\/ConfigConstants.swift",
       "kind": "StringLiteral",
       "offset": 1836,
-      "length": 7,
-      "value": "\"4.2.4\""
+      "length": 14,
+      "value": "\"5.0.0-beta.2\""
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/ConfigFiles\/ConfigConstants.swift",
       "kind": "StringLiteral",
-      "offset": 1922,
+      "offset": 1929,
       "length": 32,
       "value": "\"rook_configuration_environment\""
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/ConfigFiles\/ConfigConstants.swift",
       "kind": "StringLiteral",
-      "offset": 1995,
+      "offset": 2002,
       "length": 36,
       "value": "\"rook_historical_days_configuration\""
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/ConfigFiles\/ConfigConstants.swift",
       "kind": "StringLiteral",
-      "offset": 2078,
+      "offset": 2085,
       "length": 43,
       "value": "\"rook_historical_configuration_last_update\""
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/ConfigFiles\/ConfigConstants.swift",
       "kind": "StringLiteral",
-      "offset": 2173,
+      "offset": 2180,
       "length": 48,
       "value": "\"rook_historical_configuration_credentials_hash\""
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/ConfigFiles\/ConfigConstants.swift",
       "kind": "StringLiteral",
-      "offset": 2306,
+      "offset": 2263,
+      "length": 30,
+      "value": "\"rook_configuration_auth_mode\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/ConfigFiles\/ConfigConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 2337,
+      "length": 26,
+      "value": "\"rook_device_key_sentinel\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/ConfigFiles\/ConfigConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 2402,
+      "length": 20,
+      "value": "\"rook_session_state\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/ConfigFiles\/ConfigConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 2474,
+      "length": 36,
+      "value": "\"rook_experimental_code_mode_opt_in\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/ConfigFiles\/ConfigConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 2595,
       "length": 38,
       "value": "\"daaabbcb-5227-4eba-a2f4-f10a36ab24ef\""
     },
@@ -65247,6 +66460,20 @@
       "offset": 470,
       "length": 13,
       "value": "\"data_source\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Data\/AuthRemoteDataSource\/API\/Input\/RevokeSessionRequestDTO.swift",
+      "kind": "StringLiteral",
+      "offset": 292,
+      "length": 15,
+      "value": "\"refresh_token\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Data\/AuthRemoteDataSource\/API\/Input\/RevokeSessionRequestDTO.swift",
+      "kind": "StringLiteral",
+      "offset": 330,
+      "length": 13,
+      "value": "\"client_uuid\""
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Transmission\/Data\/TrasnmissionNetworking\/Events\/Entities\/RookActivityEventTransmissionNetworking.swift",
@@ -65881,23 +67108,37 @@
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Data\/AuthRemoteDataSource\/API\/Output\/AuthTokenResponseDTO.swift",
       "kind": "StringLiteral",
-      "offset": 307,
+      "offset": 361,
       "length": 14,
       "value": "\"access_token\""
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Data\/AuthRemoteDataSource\/API\/Output\/AuthTokenResponseDTO.swift",
       "kind": "StringLiteral",
-      "offset": 346,
+      "offset": 400,
       "length": 15,
       "value": "\"refresh_token\""
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Data\/AuthRemoteDataSource\/API\/Output\/AuthTokenResponseDTO.swift",
       "kind": "StringLiteral",
-      "offset": 383,
+      "offset": 437,
       "length": 12,
       "value": "\"expires_in\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Data\/AuthRemoteDataSource\/API\/Output\/AuthTokenResponseDTO.swift",
+      "kind": "StringLiteral",
+      "offset": 471,
+      "length": 12,
+      "value": "\"session_id\""
+    },
+    {
+      "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/Data\/AuthRemoteDataSource\/API\/Output\/AuthTokenResponseDTO.swift",
+      "kind": "StringLiteral",
+      "offset": 512,
+      "length": 20,
+      "value": "\"refresh_expires_in\""
     },
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Netwroking\/Service\/HTTPMethod.swift",
@@ -66175,7 +67416,7 @@
     {
       "filePath": "\/Users\/franciscoguerreroescamilla\/Developer\/Rook\/SDK\/RookAuthenticationSDK\/RookSDK\/Source\/Modules\/Authentication\/BearerTokenHelper.swift",
       "kind": "IntegerLiteral",
-      "offset": 527,
+      "offset": 558,
       "length": 2,
       "value": "60"
     },
